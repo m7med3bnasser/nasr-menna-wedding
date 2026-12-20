@@ -50,6 +50,8 @@ body.is-locked .wpage { overflow: hidden; }
 
 .w-splash-kicker { font-family: var(--w-display); font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--w-gold); margin-bottom: -6px !important; padding-left: 0.3em; }
 .w-splash-prompt { font-family: var(--w-display); font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--w-muted); padding-left: 0.28em; }
+.w-splash-ar { font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", "Arial", sans-serif; font-size: 15px; line-height: 1.6; color: var(--w-gold); letter-spacing: 0; margin-top: -14px !important; }
+
 .w-splash-line { width: 1px; height: 26px; background: linear-gradient(to bottom, var(--w-gold), transparent); animation: w-pulse 2.6s ease-in-out infinite; }
 
 .w-env { width: 286px; transition: transform 0.7s ease; }
