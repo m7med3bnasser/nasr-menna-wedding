@@ -137,6 +137,7 @@ body.is-locked .wpage { overflow: hidden; }
 .w-monogram span { font-family: var(--w-serif); font-style: italic; font-size: 15px; }
 .w-monogram.is-small { width: 62px; height: 62px; font-size: 13px; margin-bottom: 16px; }
 .w-names { font-family: var(--w-display); font-weight: 400; font-size: clamp(26px, 6.4vw, 40px); letter-spacing: 0.16em; text-transform: uppercase; line-height: 1.4; margin-top: 16px !important; padding-left: 0.16em; }
+.w-hero-title { display: block; font-family: var(--w-display); font-size: 0.32em; letter-spacing: 0.26em; text-transform: uppercase; color: var(--w-gold); margin-bottom: 6px; padding-left: 0.26em; }
 .w-names-amp { font-family: var(--w-serif); font-style: italic; font-size: 0.72em; letter-spacing: 0; color: var(--w-gold); padding: 0 0.26em; }
 .w-date { font-family: var(--w-display); font-size: 11px; letter-spacing: 0.26em; text-transform: uppercase; color: var(--w-muted); margin-top: 18px !important; padding-left: 0.26em; }
 
