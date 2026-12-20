@@ -71,7 +71,7 @@
         play();
         window.setTimeout(function () {
             if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
-        }, 1700);
+        }, 900);
     }
 
     if (splash) {
