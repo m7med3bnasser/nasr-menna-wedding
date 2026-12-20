@@ -44,6 +44,10 @@ body {
 .w-splash::before { content: ""; position: absolute; inset: 16px; border: 1px solid var(--w-gold-line); pointer-events: none; }
 .w-splash::after { content: ""; position: absolute; inset: 23px; border: 1px solid rgba(184, 147, 76, 0.16); pointer-events: none; }
 .w-splash.is-open { height: 0; opacity: 0; }
+body.is-locked { overflow: hidden; overscroll-behavior: none; }
+body.is-locked .w-splash { height: 100svh; min-height: 100svh; }
+body.is-locked .wpage { overflow: hidden; }
+
 .w-splash-kicker { font-family: var(--w-display); font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--w-gold); margin-bottom: -6px !important; padding-left: 0.3em; }
 .w-splash-prompt { font-family: var(--w-display); font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--w-muted); padding-left: 0.28em; }
 .w-splash-line { width: 1px; height: 26px; background: linear-gradient(to bottom, var(--w-gold), transparent); animation: w-pulse 2.6s ease-in-out infinite; }
