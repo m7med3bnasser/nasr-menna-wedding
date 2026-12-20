@@ -53,9 +53,19 @@
         else { audio.pause(); paintPlaying(false); }
     }
 
+    function unlock() {
+        document.body.classList.remove('is-locked');
+        document.removeEventListener('touchmove', blockScroll, { passive: false });
+    }
+
+    function blockScroll(event) {
+        if (!opened) event.preventDefault();
+    }
+
     function open() {
         if (opened) return;
         opened = true;
+        unlock();
         if (envelope) envelope.classList.add('is-open');
         if (splash) splash.classList.add('is-open');
         play();
@@ -81,7 +91,10 @@
     // ?open=1 skips the splash, for previews and screenshots only.
     if (/(\?|&)open=1/.test(window.location.search)) {
         opened = true;
+        unlock();
         if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
+    } else {
+        document.addEventListener('touchmove', blockScroll, { passive: false });
     }
 
     tick();
